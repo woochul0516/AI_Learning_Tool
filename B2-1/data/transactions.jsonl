@@ -1,1 +1,5 @@
-{"id": "TX-000001", "type": "expense", "date": "2024-01-15", "amount": 15000, "category": "food", "memo": "점심 식사", "tags": []}
+{"id": "TX-000002", "type": "expense", "date": "2026-11-27", "amount": 20000, "category": "food", "memo": "석식", "tags": []}
+{"id": "TX-000003", "type": "expense", "date": "2026-11-27", "amount": 20000, "category": "food", "memo": "석식", "tags": []}
+{"id": "TX-000004", "type": "expense", "date": "2026-11-27", "amount": 20000, "category": "food", "memo": "석식", "tags": []}
+{"id": "TX-000005", "type": "income", "date": "2024-11-10", "amount": 3000000, "category": "salary", "memo": "월급", "tags": ["자동생성", "반복내역"]}
+{"id": "TX-000006", "type": "expense", "date": "2024-11-25", "amount": 500000, "category": "rent", "memo": "월세", "tags": ["자동생성", "반복내역"]}
